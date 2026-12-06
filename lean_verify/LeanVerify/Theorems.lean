@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms odin_runic_scripting_reentrancy_blocked
+#print axioms odin_runic_scripting_underpaid_rejected
+#print axioms odin_runic_scripting_zero_owner_rejected
+#print axioms odin_runic_scripting_mint_preserves_cap
+#print axioms odin_runic_scripting_mint_conserves_supply_diff
+end LeanVerify

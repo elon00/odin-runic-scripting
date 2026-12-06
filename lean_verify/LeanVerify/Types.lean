@@ -1,12 +1,9 @@
+-- Grounded in odin-runic-scripting (contracts/QmoosaLaunchpadToken.sol, contracts/core/BaseDappContract.sol, contracts/interfaces/IBaseDapp.sol, test/BaseDappContract.t.sol)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def odin_runic_scriptingUnitCostWei : Nat := 100000
+def odin_runic_scriptingMaxCap : Nat := 10000
+def odin_runic_scriptingDecimals : Nat := 18
+inductive OdinRunicScriptingErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
